@@ -48,9 +48,7 @@ Saya **Alim Afandi**, web developer yang fokus membangun aplikasi full-stack den
 
 **DevOps & Tools**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
@@ -59,6 +57,9 @@ Saya **Alim Afandi**, web developer yang fokus membangun aplikasi full-stack den
 ---
 
 ## 🚀 Proyek Unggulan
+
+### 🎓 [Student Attendance System](https://github.com/limzi08/student-attendance-system)
+Sistem absensi siswa berbasis web untuk mencatat, memantau, dan merekap kehadiran siswa secara terstruktur, sehingga pencatatan tidak lagi manual dan data kehadiran mudah dilihat kapan saja. <!-- EDIT: tambahkan fitur utama dan tech stack proyek ini -->
 
 ### 🧺 [Laundry App](https://github.com/limzi08/laudry-app)
 Sistem manajemen laundry berbasis Laravel. Pelanggan bisa memesan dan melacak cucian, sementara admin/kasir mengelola order, pembayaran, dan laporan.
@@ -72,9 +73,6 @@ Sistem manajemen laundry berbasis Laravel. Pelanggan bisa memesan dan melacak cu
 
 ### ✅ [TaskFlow](https://github.com/limzi08/taskflow)
 Aplikasi manajemen tugas untuk membantu mengatur dan memantau pekerjaan. <!-- EDIT: ganti dengan deskripsi dan fitur utama TaskFlow -->
-
-### 🎓 [Student Attendance System](https://github.com/limzi08/student-attendance-system)
-Sistem absensi siswa untuk mencatat dan merekap kehadiran. <!-- EDIT: ganti dengan deskripsi dan fitur utama proyek ini -->
 
 ---
 
