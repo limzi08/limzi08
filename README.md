@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**limzi08/limzi08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Alim 👋
 
-Here are some ideas to get you started:
+### Informatics Graduate | Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an Informatics graduate interested in web development,
+backend systems, and information technology.
+
+Currently exploring modern web technologies and cloud computing.
+
+---
+
+### Tech Stack
+
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### Featured Projects
+
+- Face Recognition & GPS Attendance System
+- IT Inventory Management System
+- Personal Portfolio Website
+
+---
+
+### Currently Learning
+
+- AWS Cloud Computing
+- Linux & Networking
+- Backend Development
+
+---
+
+### Connect With Me
+
+[LinkedIn](https://linkedin.com/)
+[Portfolio](https://github.com/)
