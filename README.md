@@ -39,5 +39,5 @@ Currently exploring modern web technologies and cloud computing.
 
 ### Connect With Me
 
-[LinkedIn](https://linkedin.com/)
-[Portfolio](https://github.com/)
+[LinkedIn] (https://www.linkedin.com/in/alim-afandi-2a54ab371/)
+[Portfolio](https://alim-portofolio-iunkz5nq2-limzi.vercel.app/)
