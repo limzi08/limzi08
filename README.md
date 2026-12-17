@@ -10,7 +10,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://alim-portofolio-iunkz5nq2-limzi.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-alim-afandi.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alim-afandi-2a54ab371/)
 [![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/limzi08)
 
@@ -99,7 +99,7 @@ Sistem manajemen laundry berbasis Laravel. Pelanggan bisa memesan dan melacak cu
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/-Alim%20Afandi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alim-afandi-2a54ab371/)
-[![Portfolio](https://img.shields.io/badge/-Lihat%20Portfolio-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://alim-portofolio-iunkz5nq2-limzi.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/-Lihat%20Portfolio-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://portofolio-alim-afandi.vercel.app/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" alt="footer" />
 
