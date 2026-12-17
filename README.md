@@ -20,7 +20,7 @@
 
 ## 👋 Tentang Saya
 
-Saya **Alim Afandi**, web developer yang fokus membangun aplikasi full-stack dengan **Laravel**, **Vue**, dan **Django**. Saya suka merancang kode yang terstruktur: logika bisnis dipisah ke service/analysis layer, transaksi dan integrasi API ditangani dengan aman, serta data diolah dan divisualisasikan dengan jelas.
+Saya **Alim Afandi**, web developer yang fokus membangun aplikasi full-stack dengan **Laravel**, **Vue**, dan **Django**. Saya suka merancang kode yang terstruktur: logika bisnis dipisah ke service/analysis layer, alur data tercatat jelas, keamanan dipikirkan sejak awal, serta fitur penting dilindungi test.
 
 - 🔭 Mengembangkan aplikasi web full-stack, integrasi API, dan alur analisis data
 - 🧱 Terbiasa dengan payment gateway, queue/scheduler, laporan PDF/Excel, dan visualisasi data
@@ -67,7 +67,7 @@ Saya **Alim Afandi**, web developer yang fokus membangun aplikasi full-stack den
 
 ## 🚀 Proyek Unggulan
 
-### 🎓 Student Attendance System
+### 🎓 [Student Attendance System](https://github.com/limzi08/student-attendance-system)
 Sistem presensi mahasiswa berbasis web dan Android yang mengintegrasikan Face Recognition, Liveness Detection, dan GPS Geofencing untuk meminimalkan kecurangan titip absen serta mempermudah pemantauan kehadiran.
 
 - **Mahasiswa:** presensi lewat aplikasi Android, selfie verifikasi wajah, dan validasi lokasi GPS sesuai radius kelas
@@ -77,8 +77,6 @@ Sistem presensi mahasiswa berbasis web dan Android yang mengintegrasikan Face Re
 
 `Laravel 12` `Vue.js` `Filament 4` `MySQL` `Capacitor.js` `Face Recognition` `MediaPipe` `GPS` `Leaflet` `REST API`
 
----
-
 ### 🛒 TokoKu
 Toko online perlengkapan gaming dengan pembayaran Midtrans dan asisten belanja berbasis AI.
 
@@ -87,8 +85,6 @@ Toko online perlengkapan gaming dengan pembayaran Midtrans dan asisten belanja b
 - **Pengujian:** mencakup checkout (termasuk rollback), webhook (signature, idempotensi, restock, nominal), otorisasi, alur status admin, dan asisten AI dengan `Http::fake`
 
 `Laravel` `MySQL` `Vue 3` `Inertia.js` `Tailwind CSS` `Midtrans Snap` `Gemini API` `Queue` `Scheduler`
-
----
 
 ### 🌦️ Weather Analytics Dashboard
 Dashboard web untuk menganalisis data cuaca harian (suhu dan curah hujan) dari **Open-Meteo API**, disimpan ke database **SQL**, dianalisis dengan **pandas**, lalu ditampilkan sebagai ringkasan statistik dan grafik interaktif.
