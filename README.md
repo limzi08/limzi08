@@ -79,7 +79,8 @@ Sistem presensi mahasiswa berbasis web dan Android yang mengintegrasikan Face Re
 
 ---
 
-### 🛒 [TokoKu(https://github.com/limzi08/tokoku)]
+### 🛒 [Tokoku](https://github.com/limzi08/tokoku)
+
 Toko online perlengkapan gaming dengan pembayaran Midtrans dan asisten belanja berbasis AI.
 
 - **Fitur utama:** katalog (pencarian, filter kategori, urutan harga, pagination), keranjang, alamat pengiriman, checkout anti-overselling, pembayaran Midtrans Snap (sandbox) dengan webhook terverifikasi, riwayat & pelacakan pesanan, asisten belanja AI (tool use cari & detail produk dengan batas pemakaian), serta panel admin penjualan, produk, pesanan, dan resi
@@ -90,7 +91,7 @@ Toko online perlengkapan gaming dengan pembayaran Midtrans dan asisten belanja b
 
 ---
 
-### 🌦️ [Weather Analytics Dashboard(https://github.com/limzi08/django-weather-analytics)]
+### 🌦️ [Weather Analytics Dashboard](https://github.com/limzi08/django-weather-analytics)
 Dashboard web untuk menganalisis data cuaca harian (suhu dan curah hujan) dari **Open-Meteo API**, disimpan ke database **SQL**, dianalisis dengan **pandas**, lalu ditampilkan sebagai ringkasan statistik dan grafik interaktif.
 
 - **Fitur utama:** ambil data historis Open-Meteo (tanpa API key) lewat `fetch_weather` atau tombol **Refresh Data**, simpan ke database lewat Django ORM dengan `UniqueConstraint (city, date)`, filter kota (`?city_id=`), statistik pandas (rata-rata suhu & hujan, jumlah hari hujan, hari terpanas & terbasah, korelasi Pearson, *rolling average* 7 hari), grafik Chart.js, dan endpoint JSON `/api/analysis/`
