@@ -25,7 +25,7 @@ Saya **Alim Afandi**, web developer yang fokus membangun aplikasi full-stack den
 - 🔭 Mengembangkan aplikasi web full-stack, integrasi API, dan alur analisis data
 - 🧱 Terbiasa dengan payment gateway, queue/scheduler, laporan PDF/Excel, dan visualisasi data
 - 🤝 Terbuka untuk posisi entry-level, magang, proyek freelance, dan kolaborasi
--  🖧 Sedang mendalami IT support: jaringan dasar, troubleshooting, dan server Linux
+-  🖧  Sedang mendalami IT support: jaringan dasar, troubleshooting, dan server Linux
 - 📫 Hubungi saya lewat [LinkedIn](https://www.linkedin.com/in/alim-afandi-2a54ab371/)
   
 
@@ -68,6 +68,15 @@ Saya **Alim Afandi**, web developer yang fokus membangun aplikasi full-stack den
 ---
 
 ## 🚀 Proyek Unggulan
+### 🧺 [Laundry App](https://laudry-app-production.up.railway.app/)
+Aplikasi laundry antar-jemput dengan pelacakan status cucian, di-deploy di Railway.
+
+- **Fitur utama:** pesan online, lacak 6 tahap cucian, bayar online, nota ber-QR code, dan laporan Excel/PDF
+- **Peran:** admin, kasir, dan pelanggan dengan hak akses berbeda
+
+`Laravel` `Midtrans` `QR Code` `Railway`
+
+---
 
 ### 🎓 [Student Attendance System](https://github.com/limzi08/student-attendance-system)
 Sistem presensi mahasiswa berbasis web dan Android yang mengintegrasikan Face Recognition, Liveness Detection, dan GPS Geofencing untuk meminimalkan kecurangan titip absen serta mempermudah pemantauan kehadiran.
