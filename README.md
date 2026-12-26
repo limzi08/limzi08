@@ -107,7 +107,6 @@ Dashboard analisis suhu dan curah hujan dari Open-Meteo API dengan grafik intera
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=limzi08&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=limzi08&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
