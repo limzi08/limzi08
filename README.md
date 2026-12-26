@@ -25,7 +25,9 @@ Saya **Alim Afandi**, web developer yang fokus membangun aplikasi full-stack den
 - 🔭 Mengembangkan aplikasi web full-stack, integrasi API, dan alur analisis data
 - 🧱 Terbiasa dengan payment gateway, queue/scheduler, laporan PDF/Excel, dan visualisasi data
 - 🤝 Terbuka untuk posisi entry-level, magang, proyek freelance, dan kolaborasi
+-  🖧 Sedang mendalami IT support: jaringan dasar, troubleshooting, dan server Linux
 - 📫 Hubungi saya lewat [LinkedIn](https://www.linkedin.com/in/alim-afandi-2a54ab371/)
+  
 
 ---
 
@@ -99,6 +101,12 @@ Dashboard web untuk menganalisis data cuaca harian (suhu dan curah hujan) dari *
 - **Keputusan teknis:** pemisahan logika ke `services.py` dan `analysis.py`, validasi/idempotency penyimpanan data, proteksi CSRF, dan tes otomatis dengan `unittest.mock`
 
 `Python 3` `Django` `pandas` `Chart.js` `requests` `SQLite` `Open-Meteo API`
+
+---
+## 🖧 Lab IT Support
+
+- [Lab Jaringan Kantor](https://github.com/limzi08/lab-jaringan-kantor): VLAN, DHCP, DNS, ACL (Cisco Packet Tracer)
+- [Lab Server Linux](https://github.com/limzi08/lab-server-linux): Nginx, SSH, backup otomatis (Ubuntu Server)
 
 ---
 
